@@ -1,0 +1,113 @@
+{
+  "packages": {
+    "bmp280": {
+      "type": "lib",
+      "description": "BMP280/BME280 barometric pressure and temperature sensor (Adafruit BMP280)",
+      "author": "tsuki-team",
+      "arduino_lib": "Adafruit BMP280 Library",
+      "arch": "",
+      "category": "sensor",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/bmp280/v1.0.0/godotinolib.toml"
+      }
+    },
+    "dht": {
+      "type": "lib",
+      "description": "DHT11/DHT22 temperature and humidity sensor",
+      "author": "tsuki-team",
+      "arduino_lib": "DHT sensor library",
+      "arch": "",
+      "category": "sensor",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/dht/v1.0.0/godotinolib.toml"
+      }
+    },
+    "hcsr04": {
+      "type": "lib",
+      "description": "HC-SR04 ultrasonic distance sensor",
+      "author": "tsuki-team",
+      "arduino_lib": "",
+      "arch": "",
+      "category": "sensor",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/hcsr04/v1.0.0/godotinolib.toml"
+      }
+    },
+    "irremote": {
+      "type": "lib",
+      "description": "IR remote send and receive (IRremote library v4)",
+      "author": "tsuki-team",
+      "arduino_lib": "IRremote",
+      "arch": "",
+      "category": "sensor",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/irremote/v1.0.0/godotinolib.toml"
+      }
+    },
+    "l298n": {
+      "type": "lib",
+      "description": "L298N dual H-bridge DC motor driver",
+      "author": "tsuki-team",
+      "arduino_lib": "",
+      "arch": "",
+      "category": "actuator",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/l298n/v1.0.0/godotinolib.toml"
+      }
+    },
+    "mpu6050": {
+      "type": "lib",
+      "description": "MPU-6050 6-axis accelerometer and gyroscope (Adafruit MPU6050)",
+      "author": "tsuki-team",
+      "arduino_lib": "Adafruit MPU6050",
+      "arch": "",
+      "category": "sensor",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/mpu6050/v1.0.0/godotinolib.toml"
+      }
+    },
+    "stepper": {
+      "type": "lib",
+      "description": "AccelStepper — stepper motor driver with acceleration and speed control",
+      "author": "tsuki-team",
+      "arduino_lib": "AccelStepper",
+      "arch": "",
+      "category": "actuator",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/stepper/v1.0.0/godotinolib.toml"
+      }
+    },
+    "u8g2": {
+      "type": "lib",
+      "description": "U8g2 monochrome display library (OLED, LCD)",
+      "author": "tsuki-team",
+      "arduino_lib": "U8g2",
+      "arch": "",
+      "category": "display",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/u8g2/v1.0.0/godotinolib.toml"
+      }
+    },
+    "ws2812": {
+      "type": "lib",
+      "description": "WS2812 / NeoPixel RGB LED driver (Adafruit NeoPixel)",
+      "author": "tsuki-team",
+      "arduino_lib": "Adafruit NeoPixel",
+      "arch": "",
+      "category": "display",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": "https://raw.githubusercontent.com/tsuki-team/tsuki-pkg/main/libs/ws2812/v1.0.0/godotinolib.toml"
+      }
+    }
+  },
+  "branch": "main"
+}

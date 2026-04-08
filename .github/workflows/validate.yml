@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  tsuki-pkg :: CI :: validate
+#
+#  Runs on every push and pull request to ensure the package registry stays
+#  consistent.  Blocks merge if any invariant fails.
+#
+#  Checks performed:
+#    1. Every entry in packages.json has a godotinolib.toml at the declared path.
+#    2. Every entry in packages.json has at least one example (main.go).
+#    3. Every entry in boards.json has a tsuki_board.toml at the declared path.
+#    4. TOML files are valid (parseable).
+#    5. No duplicate package/board IDs in the index files.
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: Validate tsuki-pkg registry
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate:
+    name: Registry invariants
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout tsuki-pkg
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python deps
+        run: pip install tomllib-w 2>/dev/null || true   # tomllib is stdlib in 3.11+
+
+      - name: Validate packages.json entries
+        run: python3 .github/scripts/validate_packages.py
+
+      - name: Validate boards.json entries
+        run: python3 .github/scripts/validate_boards.py
